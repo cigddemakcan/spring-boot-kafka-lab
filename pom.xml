@@ -24,6 +24,8 @@
     </properties>
 
     <modules>
+        <module>lab-01-basic-producer-consumer/order-service</module>
+        <module>lab-01-basic-producer-consumer/notification-service</module>
     </modules>
 
 </project>
