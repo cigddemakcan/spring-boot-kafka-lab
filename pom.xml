@@ -28,6 +28,8 @@
         <module>lab-01-basic-producer-consumer/notification-service</module>
         <module>lab-02-key-value/order-service</module>
         <module>lab-02-key-value/notification-service</module>
+        <module>lab-03-consumer-groups-concurrency/order-service</module>
+        <module>lab-03-consumer-groups-concurrency/notification-service</module>
     </modules>
 
 </project>
