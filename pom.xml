@@ -26,6 +26,8 @@
     <modules>
         <module>lab-01-basic-producer-consumer/order-service</module>
         <module>lab-01-basic-producer-consumer/notification-service</module>
+        <module>lab-02-key-value/order-service</module>
+        <module>lab-02-key-value/notification-service</module>
     </modules>
 
 </project>
