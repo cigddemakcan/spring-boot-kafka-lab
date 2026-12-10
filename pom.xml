@@ -30,6 +30,8 @@
         <module>lab-02-key-value/notification-service</module>
         <module>lab-03-consumer-groups-concurrency/order-service</module>
         <module>lab-03-consumer-groups-concurrency/notification-service</module>
+        <module>lab-04-json-serialization/order-service</module>
+        <module>lab-04-json-serialization/notification-service</module>
     </modules>
 
 </project>

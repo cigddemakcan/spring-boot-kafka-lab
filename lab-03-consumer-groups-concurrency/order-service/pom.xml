@@ -10,7 +10,7 @@
         <relativePath>../../pom.xml</relativePath>
     </parent>
 
-    <artifactId>lab03-order-service</artifactId>
+    <artifactId>lab04-order-service</artifactId>
 
     <dependencies>
 
