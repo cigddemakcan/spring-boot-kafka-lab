@@ -356,7 +356,6 @@ JSON serialization does not require a different partitioning configuration.
 ```java
 package com.kafkalab.order.producer;
 
-import com.kafkalab.order.event.OrderEvent;
 import lombok.RequiredArgsConstructor;
 import org.springframework.kafka.core.KafkaTemplate;
 import org.springframework.stereotype.Component;
@@ -409,7 +408,6 @@ The producer does not manually convert the object into JSON. The configured `Jso
 ```java
 package com.kafkalab.order.service;
 
-import com.kafkalab.order.event.OrderEvent;
 import com.kafkalab.order.producer.OrderProducer;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
@@ -435,7 +433,6 @@ This lab intentionally excludes database persistence and complex business logic.
 ```java
 package com.kafkalab.order.controller;
 
-import com.kafkalab.order.event.OrderEvent;
 import com.kafkalab.order.service.OrderService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;

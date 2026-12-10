@@ -32,6 +32,8 @@
         <module>lab-03-consumer-groups-concurrency/notification-service</module>
         <module>lab-04-json-serialization/order-service</module>
         <module>lab-04-json-serialization/notification-service</module>
+        <module>lab-05-multiple-topics/order-service</module>
+        <module>lab-05-multiple-topics/notification-service</module>
     </modules>
 
 </project>
