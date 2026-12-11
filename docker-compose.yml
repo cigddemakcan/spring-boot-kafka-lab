@@ -31,5 +31,33 @@ services:
     depends_on:
       - kafka
 
+
+
+  order-db:
+    image: postgres:18-alpine
+    container_name: kafka-lab-order-db
+    ports:
+      - "5433:5432"
+    environment:
+      POSTGRES_DB: order_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    volumes:
+      - order-data:/var/lib/postgresql
+
+  notification-db:
+    image: postgres:18-alpine
+    container_name: kafka-lab-notification-db
+    ports:
+      - "5434:5432"
+    environment:
+      POSTGRES_DB: notification_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    volumes:
+      - notification-data:/var/lib/postgresql
+
 volumes:
   kafka-data:
+  order-data:
+  notification-data:
